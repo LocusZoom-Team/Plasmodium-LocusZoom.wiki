@@ -1,1 +1,1 @@
-To use our own monoclonal genotypic data, please visit https://zenodo.org/records/19666916 and download the .zip file.
+To use our own monoclonal genotypic data, please visit https://zenodo.org/records/19666916 and download the .zip file. This is needed for generating your own bed files for LD matrix generation.
