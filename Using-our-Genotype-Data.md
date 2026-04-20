@@ -1,0 +1,1 @@
+To use our own monoclonal genotypic data, please visit https://zenodo.org/records/19666916 and download the .zip file.
