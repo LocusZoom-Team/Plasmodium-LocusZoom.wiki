@@ -34,4 +34,4 @@ Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07
 <img width="703" height="455" alt="image" src="https://github.com/user-attachments/assets/fa8d0e7e-00f4-4c32-ae3c-0d5f083a4c7b" />
 
 
-![Example Run: Association of SNP 296804 with monoclonal infections.](output.jpeg)
+
