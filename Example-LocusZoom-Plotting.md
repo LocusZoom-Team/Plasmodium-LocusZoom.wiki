@@ -12,9 +12,9 @@ LocusZoom requires 3 files:
 
 Chromosome: 7
 
-SNP: 296804
+SNP: 403621
 
-Phenotype: Monoclonal infections.
+Phenotype: Chloroquine resistance in monoclonal infections.
 
 Code:
 
