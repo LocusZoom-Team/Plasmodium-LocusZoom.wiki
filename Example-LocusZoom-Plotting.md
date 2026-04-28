@@ -6,7 +6,7 @@ LocusZoom requires 3 files:
 
 `Example.genes`: A genelist generated from an annotated genome file. More information regarding *P. falciparum* annotated genome can be found at: https://www.malariagen.net/resource/34/
 
-`testrunLD.ld`: A linkage disequillibrium measurement file generated from bed files. To generate your own, see the `README.md`.
+`LD.ld`: A linkage disequillibrium measurement file generated from bed files. To generate your own, see the `README.md`.
 
 ### LD Script
 
