@@ -1,12 +1,3 @@
-Dependancies Required: PLINK
-
-To install PLINK:
-
-```{bash}
-wget https://s3.amazonaws.com/plink1-assets/plink_linux_x86_64_20230116.zip
-unzip plink_linux_x86_64_20230116.zip
-```
-
 You must have three bed files generated from your genotype VCF results. This can be done through PLINK, but we have provided our own in the `LD_Bed` folder.
 
 Select the desired chromosome from `Pfalciparum_gene_list.txt`. This must be an exact match to the name present in the row/column (i.e. Pf3D7_10_v3 selects chromosome 10). Select your desired base pair range via the --from-bp and --to-bp arguments. Set a range of 50-1000 for the --ld-window-kb argument. To select your lead SNP (--ld-snp), make sure that it is coming from the same chromosome, and that it exists within the basepair window specified.
