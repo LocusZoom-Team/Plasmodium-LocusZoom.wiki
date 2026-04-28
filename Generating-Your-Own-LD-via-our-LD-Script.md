@@ -1,6 +1,8 @@
 You must have three bed files generated from your genotype VCF results. This can be done through PLINK, but we have provided our own in the `LD_Bed` folder.
 
-Select the desired chromosome from `Pfalciparum_gene_list.txt`. This must be an exact match to the name present in the row/column (i.e. Pf3D7_10_v3 selects chromosome 10). Select your desired base pair range via the --from-bp and --to-bp arguments. Set a range of 50-1000 for the --ld-window-kb argument. To select your lead SNP (--ld-snp), make sure that it is coming from the same chromosome, and that it exists within the basepair window specified.
+Select the desired chromosome from `Pfalciparum_gene_list.txt`. This must be an exact match to the name present in the row/column (i.e. Pf3D7_10_v3 selects chromosome 10). Select your desired base pair range via the --from-bp and --to-bp arguments, which must a valid range within the chromosome. Set a range of 50-1000 for the --ld-window-kb argument. 
+
+To select your lead SNP (--ld-snp), navigate to the `LD_Bed` folder, `bed_file.bim`, or your own .bim file. Select a SNP from the list in the .bim file, making sure that it is on the same chromosome you chose from the gene list, and that it exists within the base pair range you selected.
 
 You must change directory into the plink folder you created when unzipping plink. If using plink a different way, ignore this.
 
