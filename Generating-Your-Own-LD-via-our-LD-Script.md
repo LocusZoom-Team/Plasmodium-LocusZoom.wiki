@@ -6,6 +6,8 @@ To select your lead SNP (--ld-snp), navigate to the `LD_Bed` folder, `bed_file.b
 
 You must change directory into the plink folder you created when unzipping plink. If using plink a different way, ignore this.
 
+ATTENTION: You must unzip the bed_file.zip into the LD_bed folder before proceeding to generate your own bed file.
+
 Example terminal code: 
 
 ```{bash}
