@@ -10,6 +10,8 @@ LocusZoom requires 3 files:
 
 ### LD Script
 
+NOTE: File paths differ based on your named directories and if you are using our LD files.
+
 Chromosome: 7
 
 SNP: 403621
