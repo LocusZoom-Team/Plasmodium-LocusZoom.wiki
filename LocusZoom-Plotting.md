@@ -1,4 +1,4 @@
-### Information Regarding a Test Run for LocusZoom Plasmodium Falciparum Using Our Example Data
+### Information Regarding a Test Run using our Example for LocusZoom Plasmodium Falciparum Using Our Example Data
 
 LocusZoom requires 3 files:
 
@@ -7,6 +7,8 @@ LocusZoom requires 3 files:
 `Example.genes`: A genelist generated from an annotated genome file. More information regarding *P. falciparum* annotated genome can be found at: https://www.malariagen.net/resource/34/
 
 `LD.ld`: A linkage disequillibrium measurement file generated from bed files. To generate your own, see the `README.md`.
+
+All of these can be found in the `Example` folder.
 
 ### LD Script
 
