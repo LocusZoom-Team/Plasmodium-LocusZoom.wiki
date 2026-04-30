@@ -30,7 +30,7 @@ Code:
 `Rscript` `Rfile(runslocuszoom)` `associationfile` `ldfile` `leadSNP` `genefile` `secondarySNP` `bpoffset` `plottitle`
 
 ```{bash}
-Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07_v3:404008 10000 SNP_403621_Association_With_Mono /home/user/Plasmodium-LocusZoom/Example/output.jpeg
+Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07_v3:385921 10000 SNP_403621_Association_With_Mono /home/user/Plasmodium-LocusZoom/Example/output.jpeg
 ```
 
 ### Example Run: Association of SNP 403621 with chloroquine resistance in monoclonal infections.
