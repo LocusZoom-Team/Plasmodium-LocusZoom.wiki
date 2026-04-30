@@ -23,7 +23,7 @@ Phenotype: Chloroquine resistance in monoclonal infections.
 Code:
 
 ```{bash}
-./plink --bfile /home/user/Plasmodium-LocusZoom/LD_Bed/bed_file --allow-extra-chr --chr Pf3D7_07_v3 --from-bp 200000 --to-bp 600000 --r2 --ld-window 100000000 --ld-window-kb 500 --ld-window-r2 0 --ld-snp Pf3D7_07_v3:403621 --keep-allele-order --out /home/user/testrunLD
+./plink --bfile /home/user/Plasmodium-LocusZoom/LD_Bed/bed_file --allow-extra-chr --chr Pf3D7_07_v3 --from-bp 200000 --to-bp 600000 --r2 --ld-window 100000000 --ld-window-kb 500 --ld-window-r2 0 --ld-snp Pf3D7_07_v3:403621 --keep-allele-order --out /home/user/LD
 ```
 ### LocusZoom Run
 
