@@ -35,7 +35,7 @@ Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07
 
 ### Example Run: Association of SNP 403621 with chloroquine resistance in monoclonal infections.
 
-<img width="707" height="458" alt="image" src="https://github.com/user-attachments/assets/61cb62a8-e6ef-48c7-aebb-aec5343094c7" />
+<img width="704" height="458" alt="image" src="https://github.com/user-attachments/assets/2af2de2b-92c8-4ac5-b21e-3b2fb5a0773e" />
 
 
 
