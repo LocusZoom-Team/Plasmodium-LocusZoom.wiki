@@ -17,4 +17,6 @@ cd plink
 
 NOTE: File paths differ based on where your directories are and if you are using our LD bed files.
 
+The script generates three files: .log, .nosex, .ld
+
 The file you will generate and use for LocusZoom is `LDfile.ld`. To verify it generated correctly, view and confirm that the SNP_A column is the SNP you specified, and the r2 (R-Squared) column values are reasonable.
