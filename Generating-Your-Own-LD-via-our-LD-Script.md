@@ -17,6 +17,13 @@ cd plink
 
 NOTE: File paths differ based on where your directories are and if you are using our LD bed files. The code displayed above is an example.
 
-The script generates three files: .log, .nosex, .ld
+If calling plink differently or if you want to streamline generating the LD, we have provided a `.sh` script in the `functions` folder for you to use.
 
-The file you will generate and use for LocusZoom is `LDfile.ld`. To verify it generated correctly, view and confirm that the SNP_A column is the SNP you specified, and the r2 (R-Squared) column values are reasonable.
+```{bash}
+cd functions/
+bash extractLD_bfile.sh plink_path bfile_prefix chr pos_start pos_end top_snp window_kb out_file
+```
+
+Generating the LD using our scripts generates three files: .log, .nosex, .ld
+
+The file you will generate and use for LocusZoom is `.ld`. The other files are unnecessary for LocusZoom. To verify it generated correctly, view and confirm that the SNP_A column is the SNP you specified, and the r2 (R-Squared) column values are reasonable.
