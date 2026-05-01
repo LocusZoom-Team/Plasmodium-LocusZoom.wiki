@@ -2,13 +2,13 @@
 
 LocusZoom requires 3 files:
 
-`example.assoc.log`: A logistic association file generated from your GWAS association test, via PLINK.
+`example.assoc.log`: A logistic association file generated from your GWAS association test, via PLINK. We have provided 10 different files in the `AssociationFiles` folder.
 
 `Example.genes`: A genelist generated from an annotated genome file. More information regarding *P. falciparum* annotated genome can be found at: https://www.malariagen.net/resource/34/
 
-`LD.ld`: A linkage disequillibrium measurement file generated from bed files. To generate your own, see the `README.md`.
+`LD.ld`: A linkage disequillibrium measurement file generated from bed files. To generate one with a SNP of interest, see the wiki's LD generation page.
 
-All of these can be found in the `Example` folder.
+In the `Example` folder, these files are pre-generated for you to try our LocusZoom run script, listed below.
 
 ### LD Script
 
@@ -20,14 +20,14 @@ SNP: 403621
 
 Phenotype: Chloroquine resistance in monoclonal infections.
 
-Code:
+Code (You do not have to do this when running our wrapper script with the provided files in our `Example` folder):
 
 ```{bash}
 ./plink --bfile /home/user/Plasmodium-LocusZoom/LD_Bed/bed_file --allow-extra-chr --chr Pf3D7_07_v3 --from-bp 300000 --to-bp 500000 --r2 --ld-window 100000000 --ld-window-kb 500 --ld-window-r2 0 --ld-snp Pf3D7_07_v3:403621 --keep-allele-order --out /home/user/LD
 ```
 ### LocusZoom Run
 
-`Rscript` `Rfile(runslocuszoom)` `associationfile` `ldfile` `leadSNP` `genefile` `secondarySNP` `bpoffset` `plottitle`
+`Rscript` `Rfile(runslocuszoom)` `associationfile` `ldfile` `leadSNP` `genefile` `secondarySNP` `bpoffset` `plottitle` `output`
 
 ```{bash}
 Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07_v3:385921 10000 SNP_403621_Association_With_Mono /home/user/Plasmodium-LocusZoom/Example/output.jpeg
