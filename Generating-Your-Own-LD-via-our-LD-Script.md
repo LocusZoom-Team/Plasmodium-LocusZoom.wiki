@@ -27,3 +27,5 @@ bash extractLD_bfile.sh plink_path bfile_prefix chr pos_start pos_end top_snp wi
 Generating the LD using our scripts generates three files: .log, .nosex, .ld
 
 The file you will generate and use for LocusZoom is `.ld`. The other files are unnecessary for LocusZoom. To verify it generated correctly, view and confirm that the SNP_A column is the SNP you specified, and the r2 (R-Squared) column values are reasonable.
+
+Now you are ready to plot. Go to the LocusZoom plotting page of this wiki to continue.
