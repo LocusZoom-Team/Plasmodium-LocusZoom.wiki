@@ -37,5 +37,11 @@ Rscript test.R example.assoc.log LD.ld Pf3D7_07_v3:403621 Example.genes Pf3D7_07
 
 <img width="704" height="458" alt="image" src="https://github.com/user-attachments/assets/2af2de2b-92c8-4ac5-b21e-3b2fb5a0773e" />
 
+### IMPORTANT: If Running Tool Without Example Data
+
+You can run the tool from the `functions` folder. If copying files into a different folder, make sure `locus_zoom.R` and `generate_plot.R` are in the same folder when running tool.
+
+
+
 
 
