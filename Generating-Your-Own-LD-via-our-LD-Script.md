@@ -1,4 +1,4 @@
-You must have three bed files generated from your genotype VCF results. This can be done through PLINK, but we have provided our own in the `LD_Bed` folder.
+You must have three bed files generated from your genotype VCF results. This can be done through PLINK via the genotypic data provided in a separate wiki page, but we have provided our own in the `LD_Bed` folder.
 
 Select the desired chromosome from `Pfalciparum_gene_list.txt`. This must be an exact match to the name present in the row/column (i.e. Pf3D7_10_v3 selects chromosome 10). Select your desired base pair range via the --from-bp and --to-bp arguments, which must a valid range within the chromosome. Set a range of 50-1000 for the --ld-window-kb argument. 
 
@@ -15,7 +15,7 @@ cd plink
 ./plink --bfile /home/user/Plasmodium-LocusZoom/LD_Bed/bed_file --allow-extra-chr --chr Pf3D7_07_v3 --from-bp 300000 --to-bp 500000 --r2 --ld-window 100000000 --ld-window-kb 500 --ld-window-r2 0 --ld-snp Pf3D7_07_v3:403621 --keep-allele-order --out /home/user/LD_files/LDfile
 ```
 
-NOTE: File paths differ based on where your directories are and if you are using our LD bed files.
+NOTE: File paths differ based on where your directories are and if you are using our LD bed files. The code displayed above is an example.
 
 The script generates three files: .log, .nosex, .ld
 
